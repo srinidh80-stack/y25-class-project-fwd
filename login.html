@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LoanEase · Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">LoanEase</div>
+    <ul class="nav-links">
+      <li><a href="index.html#features">Features</a></li>
+      <li><a href="index.html#roles">Roles</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </header>
+
+  <div class="center-wrapper">
+    <div class="login-card">
+      <h1>Welcome back</h1>
+      <p>Sign in as Admin, Lender, Borrower, or Analyst to continue.</p>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+        </div>
+        <div class="form-group">
+          <label for="account">Account Number</label>
+          <input type="text" id="account" required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required />
+        </div>
+        <div class="form-group">
+          <label for="role">Role</label>
+          <select id="role" style="width:100%;padding:10px 11px;border-radius:12px;border:1px solid rgba(148,163,184,0.7);background:rgba(15,23,42,0.95);color:#e5e7eb;">
+            <option value="admin">Admin</option>
+            <option value="lender">Lender</option>
+            <option value="borrower">Borrower</option>
+            <option value="analyst">Financial Analyst</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;margin-top:8px;">
+          <span>Login</span>
+        </button>
+      </form>
+      <p style="font-size:11px;color:#9ca3af;margin-top:10px;">
+        Demo only · any non‑empty credentials will redirect to the selected dashboard.
+      </p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    2025 LoanEase · Secure demo login.
+  </footer>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const email = document.getElementById("email").value.trim();
+      const acc = document.getElementById("account").value.trim();
+      const pwd = document.getElementById("password").value.trim();
+      const role = document.getElementById("role").value;
+
+      if (!email || !acc || !pwd) {
+        alert("Please fill all fields.");
+        return;
+      }
+
+      let target = "index.html";
+      if (role === "admin") target = "admin.html";
+      else if (role === "lender") target = "lender.html";
+      else if (role === "borrower") target = "borrower.html";
+      else if (role === "analyst") target = "analyst.html";
+
+      window.location.href = target;
+    });
+  </script>
+</body>
+</html>

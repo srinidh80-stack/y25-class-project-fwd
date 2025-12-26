@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LoanEase - Effortless Loan Management</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">LoanEase</div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#roles">Roles</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </header>
+
+  <main class="main-wrapper">
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <div class="hero-badges">
+          <span class="badge">FEDF‑PS15 · Loan Issuance Flow</span>
+          <span class="badge">Real‑time insights</span>
+        </div>
+        <h1>Effortless Loan Management for Lenders & Borrowers</h1>
+        <p>
+          Track issuance, payments, and interest in one clean dashboard.
+          Automate schedules, keep transaction records organized, and give every role the tools it needs.
+        </p>
+        <a class="btn-primary" href="login.html">
+          <span>Get Started</span>
+          <span>→</span>
+        </a>
+      </div>
+
+      <aside class="hero-side-card">
+        <h3>Live Portfolio Snapshot</h3>
+        <p style="font-size:12px;color:#cbd5f5;">
+          Example metrics for demo purposes.
+        </p>
+        <div class="hero-metrics">
+          <div class="metric">
+            Active Loans
+            <span>128</span>
+            Monthly volume up 18%.
+          </div>
+          <div class="metric">
+            On‑time EMIs
+            <span>93%</span>
+            Healthy repayment behavior.
+          </div>
+          <div class="metric">
+            Total Outstanding
+            <span>₹1.9 Cr</span>
+            Across all lenders.
+          </div>
+          <div class="metric">
+            At‑Risk Loans
+            <span>7</span>
+            Flagged for review.
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Key Features -->
+    <section id="features">
+      <h2 class="section-title">Key Features</h2>
+      <p class="section-subtitle">
+        Everything you need to issue loans, calculate interest, and track repayments.
+      </p>
+
+      <div class="features-grid">
+        <a class="feature-card" href="features.html#issuance">
+          <div class="feature-card-icon">🧾</div>
+          <h3>Loan Issuance Pipeline</h3>
+          <p>Create, approve, and disburse loans with clear stages.</p>
+        </a>
+
+        <a class="feature-card" href="features.html#payments">
+          <div class="feature-card-icon">💸</div>
+          <h3>Payment Schedules</h3>
+          <p>Generate EMI calendars and track every installment.</p>
+        </a>
+
+        <a class="feature-card" href="features.html#interest">
+          <div class="feature-card-icon">📈</div>
+          <h3>Interest Calculations</h3>
+          <p>Handle flat, reducing balance, and custom rates.</p>
+        </a>
+
+        <a class="feature-card" href="features.html#records">
+          <div class="feature-card-icon">📚</div>
+          <h3>Transaction Records</h3>
+          <p>Maintain auditable logs for every credit and debit.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Roles -->
+    <section id="roles">
+      <h2 class="section-title">User Roles</h2>
+      <p class="section-subtitle">
+        Each role gets a focused workspace tuned to its responsibilities.
+      </p>
+
+      <div class="roles-grid">
+        <button class="role-btn" onclick="location.href='admin.html'">
+          Admin · Platform & Users
+        </button>
+        <button class="role-btn" onclick="location.href='lender.html'">
+          Lender · Offers & Collections
+        </button>
+        <button class="role-btn" onclick="location.href='borrower.html'">
+          Borrower · My Loans & EMIs
+        </button>
+        <button class="role-btn" onclick="location.href='analyst.html'">
+          Financial Analyst · Risk & Reports
+        </button>
+      </div>
+        <!-- EMI Calculator -->
+    <div class="card">
+      <h2>EMI Calculator</h2>
+      <input id="loanAmount" type="number" placeholder="Loan Amount (₹)">
+      <input id="interestRate" type="number" placeholder="Interest Rate (%)">
+      <input id="loanTenure" type="number" placeholder="Tenure (Years)">
+      <button onclick="calculateEMI()">Calculate EMI</button>
+      <p id="emiResult" class="result"></p>
+    </div>
+
+    <!-- GST Calculator -->
+    <div class="card">
+      <h2>GST Calculator</h2>
+      <input id="gstAmount" type="number" placeholder="Amount (₹)">
+      <input id="gstRate" type="number" placeholder="GST Rate (%)">
+      <button onclick="calculateGST()">Calculate GST</button>
+      <p id="gstResult" class="result"></p>
+    </div>
+
+    <!-- Tax Calculator -->
+    <div class="card">
+      <h2>Income Tax Calculator</h2>
+      <input id="income" type="number" placeholder="Annual Income (₹)">
+      <button onclick="calculateTax()">Calculate Tax</button>
+      <p id="taxResult" class="result"></p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+    </section>
+  </main>
+
+  <footer class="footer">
+    2025 LoanEase · FEDF‑PS15 · Demo web application for loan issuance & tracking.
+  </footer>
+</body>
+</html>

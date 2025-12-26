@@ -1,0 +1,128 @@
+/* ===== About / Contact specific ===== */
+.about-grid,
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 26px;
+  margin-top: 10px;
+}
+
+.about-blurb {
+  font-size: 14px;
+  color: #e5e7eb;
+  line-height: 1.7;
+}
+
+.timeline {
+  margin-top: 16px;
+  border-left: 2px solid rgba(148, 163, 184, 0.7);
+  padding-left: 16px;
+}
+
+.timeline-item {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 4px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -11px;
+  top: 6px;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #22c55e, #38bdf8);
+}
+
+/* floating stat cards on about page */
+.pill-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.pill-stat {
+  padding: 12px 14px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(51, 65, 85, 0.9);
+  font-size: 12px;
+  color: #cbd5f5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.pill-stat span {
+  font-weight: 700;
+  color: #22c55e;
+}
+
+.pill-stat:hover {
+  transform: translateY(-4px);
+  border-color: #22c55e;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.9);
+}
+
+/* Contact form layout */
+.contact-grid {
+  align-items: stretch;
+}
+
+.contact-card {
+  padding: 18px 16px;
+  border-radius: 22px;
+  background: radial-gradient(circle at top left, rgba(248, 250, 252, 0.16), rgba(15, 23, 42, 0.96));
+  border: 1px solid rgba(148, 163, 184, 0.8);
+  box-shadow: 0 26px 80px rgba(15, 23, 42, 0.97);
+  color: #e5e7eb;
+}
+
+.contact-methods {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.contact-pill {
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(51, 65, 85, 0.9);
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-pill:hover {
+  transform: translateY(-3px);
+  border-color: #38bdf8;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.9);
+}
+
+/* contact form button pulse */
+.btn-pulse {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-pulse::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle, rgba(248, 250, 252, 0.32), transparent 60%);
+  transform: scale(0);
+  opacity: 0;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.btn-pulse:hover::after {
+  transform: scale(1.5);
+  opacity: 1;
+}

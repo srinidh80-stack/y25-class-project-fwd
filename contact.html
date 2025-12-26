@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LoanEase · Contact</title>
+  <link rel="stylesheet" href="info.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">LoanEase</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </header>
+
+  <main class="page-shell">
+    <h1>Contact Us</h1>
+    <p>
+      Have a question about LoanEase or want to extend this project? Send a
+      message using the form or reach out through the channels on the right.
+    </p>
+
+    <section class="contact-grid">
+      <!-- Contact form -->
+      <div class="contact-card">
+        <h2 style="font-size:16px;margin-bottom:8px;">Send a message</h2>
+        <p style="font-size:13px;color:#cbd5f5;margin-bottom:10px;">
+          This demo form doesn’t send real emails but shows how your production
+          contact flow could look.
+        </p>
+
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="cname">Name</label>
+            <input type="text" id="cname" required />
+          </div>
+          <div class="form-group">
+            <label for="cemail">Email</label>
+            <input type="email" id="cemail" required />
+          </div>
+          <div class="form-group">
+            <label for="csubject">Subject</label>
+            <input type="text" id="csubject" required />
+          </div>
+          <div class="form-group">
+            <label for="cmessage">Message</label>
+            <textarea id="cmessage" rows="4" style="width:100%;padding:10px 11px;border-radius:12px;border:1px solid rgba(148,163,184,0.7);background:rgba(15,23,42,0.95);color:#e5e7eb;resize:vertical;" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary btn-pulse" style="width:100%;justify-content:center;margin-top:6px;">
+            <span>Send Message</span>
+          </button>
+        </form>
+        <p id="contactStatus" style="font-size:12px;color:#22c55e;margin-top:8px;display:none;">
+          Thanks! Your demo message was captured.
+        </p>
+      </div>
+
+      <!-- Other contact options -->
+      <aside>
+        <h2 style="font-size:16px;margin-bottom:10px;">Reach the team</h2>
+        <div class="contact-methods">
+          <div class="contact-pill">
+            <span>📧</span>
+            <span>support@loanease.demo</span>
+          </div>
+          <div class="contact-pill">
+            <span>💬</span>
+            <span>Project chat during demo hours</span>
+          </div>
+          <div class="contact-pill">
+            <span>📍</span>
+            <span>KL University · FEDF‑PS15 project space</span>
+          </div>
+          <div class="contact-pill">
+            <span>📑</span>
+            <span>Documentation & updates in the project repo</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    2025 LoanEase · Get in touch with the project team.
+  </footer>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const status = document.getElementById("contactStatus");
+      status.style.display = "block";
+      setTimeout(() => {
+        status.style.display = "none";
+      }, 3500);
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
